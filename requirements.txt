@@ -1,0 +1,8 @@
+pandas==2.2.2
+requests==2.32.3
+requests-file==2.1.0
+matplotlib==3.5.1
+matplotlib-inline==0.1.7
+numpy==1.26.4
+seaborn==0.13.2
+scikit-learn==0.23.2
